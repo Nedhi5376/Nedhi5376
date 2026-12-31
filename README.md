@@ -1,41 +1,28 @@
 # 👋 Hi, I'm Nadhii Jemal Abdula
 
-<div align="center">
+\<div align="center">
 
-<!-- Animated Gradient Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=200&section=header&text=Nadhii%20Jemal%20Abdula&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=200&section=header&text=Nadhii%20Jemal%20Abdula&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:9333EA,50:6366F1,100:06B6D4\&height=200\&section=header\&text=Nadhii%20Jemal%20Abdula\&fontSize=38\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer\&descAlignY=58\&descSize=17)" />
 
-### Software Engineering Student | Full-Stack Developer | Technology Enthusiast
+### Software Engineering | Full-Stack Development | Technology Innovation
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=750&lines=Building+Real-World+Software+Solutions;Full-Stack+Web+%26+Mobile+Development;Exploring+DevOps+%26+Cybersecurity;Turning+Ideas+Into+Working+Products;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=750&lines=Building+Real-World+Software+Solutions;Full-Stack+Web+%26+Mobile+Development;Exploring+DevOps+%26+Cybersecurity;Turning+Ideas+Into+Working+Products;Always+Learning+%7C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=900\&color=6366F1\&center=true\&vCenter=true\&width=750\&lines=Building+Real-World+Software+Solutions;Full-Stack+Web+%26+Mobile+Development;Exploring+DevOps+%26+Cybersecurity;Turning+Ideas+Into+Working+Products;Always+Learning+%7C+Always+Building)" alt="Animated introduction" />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Nedhi5376">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://professional-portfolio-theta-khaki.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:nadhijemal503@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<a href="[https://github.com/Nedhi5376](https://github.com/Nedhi5376)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/nedhi-jemal-8306b3371/](https://www.linkedin.com/in/nedhi-jemal-8306b3371/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://professional-portfolio-theta-khaki.vercel.app/](https://professional-portfolio-theta-khaki.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="mailto\:nadhijemal503\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nedhi5376&label=PROFILE%20VIEWS&color=6366F1&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/Nedhi5376?label=FOLLOWERS&style=for-the-badge&color=22C55E&logo=github" />
+\<img src="[https://komarev.com/ghpvc/?username=Nedhi5376&label=PROFILE%20VIEWS&color=6366F1&style=for-the-badge](https://komarev.com/ghpvc/?username=Nedhi5376\&label=PROFILE%20VIEWS\&color=6366F1\&style=for-the-badge)" /> \<img src="[https://img.shields.io/github/followers/Nedhi5376?label=FOLLOWERS&style=for-the-badge&color=22C55E&logo=github](https://img.shields.io/github/followers/Nedhi5376?label=FOLLOWERS\&style=for-the-badge\&color=22C55E\&logo=github)" />
 
-</div>
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Nadhii Jemal Abdula**, a Software Engineering student at **Haramaya University, Ethiopia**, passionate about designing and developing practical software solutions.
+Hello! I'm **Nadhii Jemal Abdula**, a Software Engineering graduate from **Haramaya University, Ethiopia**, passionate about designing and developing practical software solutions.
 
 I enjoy transforming real-world problems into useful digital products through software engineering, modern development technologies, and continuous learning.
 
@@ -43,7 +30,7 @@ I enjoy transforming real-world problems into useful digital products through so
 - 💻 Interested in Full-Stack Web and Mobile Development.
 - 🚀 Building practical software products and applications.
 - 🔐 Exploring Cybersecurity and Application Security.
-- ⚙️ Currently expanding my knowledge of DevOps.
+- ⚙️ Expanding my knowledge of DevOps.
 - 🧠 Interested in Software Architecture, Clean Code, and Problem Solving.
 - 🌍 Open to learning, collaboration, and meaningful technology projects.
 
@@ -51,119 +38,120 @@ I enjoy transforming real-world problems into useful digital products through so
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technology Stack & Engineering Skills
 
-### Programming Languages
+\<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,cpp,cs,php,js,ts,python" />
-</p>
+### 💻 Programming Languages
 
-### Frontend Development
+\<p> \<img src="[https://skillicons.dev/icons?i=java,cpp,cs,php,js,ts,python&theme=dark](https://skillicons.dev/icons?i=java,cpp,cs,php,js,ts,python\&theme=dark)" alt="Programming Languages" /> \</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
-</p>
+### 🎨 Frontend Development
 
-### Backend Development
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&theme=dark)" alt="Frontend Technologies" /> \</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,django" />
-</p>
+### ⚙️ Backend Development
 
-### Mobile Application Development
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,dotnet,php,python,django&theme=dark](https://skillicons.dev/icons?i=nodejs,express,dotnet,php,python,django\&theme=dark)" alt="Backend Technologies" /> \</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,expo" />
-</p>
+### 📱 Mobile Application Development
 
-### Databases
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,expo&theme=dark](https://skillicons.dev/icons?i=react,expo\&theme=dark)" alt="Mobile Development Technologies" />
+\</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>
+### 🗄️ Database & Data Management
 
-### Tools & Technologies
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb\&theme=dark)" alt="Database Technologies" /> \</p>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
-</p>
+### ☁️ DevOps & Cloud Technologies
 
-### Engineering Practices
+\<p> \<img src="[https://skillicons.dev/icons?i=docker,linux,githubactions&theme=dark](https://skillicons.dev/icons?i=docker,linux,githubactions\&theme=dark)" alt="DevOps and Cloud Technologies" /> \</p>
 
-- RESTful API Design and Integration
-- Object-Oriented Programming (OOP)
-- Clean Architecture and Separation of Concerns
-- Database Design and Normalization
-- Authentication and Authorization
-- Software Testing and Debugging
-- Version Control and Team Collaboration
-- CI/CD and Deployment Fundamentals
+### 🔧 Development Tools & Version Control
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" alt="Development Tools" /> \</p>
+
+\</div>
+
+### 🧩 Software Engineering Practices
+
+| Engineering Area      | Skills & Practices                            |
+| --------------------- | --------------------------------------------- |
+| Software Development  | OOP, Data Structures, Algorithms              |
+| Frontend Engineering  | Responsive UI, Component-Based Architecture   |
+| Backend Engineering   | REST API Development, API Integration         |
+| Software Architecture | Clean Architecture, MVC, Layered Architecture |
+| Database Engineering  | Database Design, SQL, Normalization           |
+| Application Security  | Authentication, Authorization, API Security   |
+| Quality Engineering   | Software Testing, Debugging, Clean Code       |
+| Collaboration         | Git, GitHub, Team-Based Development           |
+| Deployment            | Docker, CI/CD Fundamentals                    |
 
 ---
 
-## 🚀 What I'm Building
+## 🚀 Featured Project
 
 ### 📱 Digital Shop
 
-An offline-first digital business management and financial recordkeeping platform designed for Ethiopian micro and small enterprises.
+**An Offline-First Digital Business Management and Financial Recordkeeping Platform for Ethiopian Micro and Small Enterprises.**
 
-**Core focus:**
+Digital Shop aims to help small businesses manage their daily operations through accessible digital technology.
+
+**Core Features**
+
 - Sales and purchase management.
 - Inventory and stock tracking.
 - Customer and supplier debt management.
 - Business financial records and reports.
 - Multilingual support.
+- Offline-first functionality.
 
-**Technology:** React Native, Expo, Node.js, Express, PostgreSQL.
+**Technology Stack**
 
-My goal is to help small businesses manage their daily operations more efficiently through accessible technology.
+\<p> \<img src="[https://skillicons.dev/icons?i=react,expo,nodejs,express,postgres&theme=dark](https://skillicons.dev/icons?i=react,expo,nodejs,express,postgres\&theme=dark)" alt="Digital Shop technology stack" /> \</p>
 
 ---
 
-## 🎯 Current Learning Goals
+## 📚 Currently Exploring
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/FOCUS-DEVOPS-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ARCHITECTURE-8B5CF6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-16A34A?style=for-the-badge" />
+\<img src="[https://skillicons.dev/icons?i=docker,linux,aws,nginx&theme=dark](https://skillicons.dev/icons?i=docker,linux,aws,nginx\&theme=dark)" alt="Learning technologies" />
 
-</div>
+\</div>
 
-- Docker and containerization.
-- Linux administration.
-- CI/CD pipelines.
-- Cloud deployment.
-- Application security.
+- DevOps and CI/CD pipelines.
+- Containerization with Docker.
+- Cloud infrastructure and deployment.
 - Scalable backend architecture.
-- Advanced React and mobile development.
+- Application security and cybersecurity.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nedhi5376&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nedhi5376&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Nedhi5376\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nedhi5376&layout=compact&theme=tokyonight&hide_border=true" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nedhi5376&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nedhi5376\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nedhi5376&theme=tokyonight&hide_border=true" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Nedhi5376&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Nedhi5376\&theme=tokyonight\&hide_border=true)" />
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nedhi5376&theme=tokyo-night&hide_border=true&area=true" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Nedhi5376&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Nedhi5376\&theme=tokyo-night\&hide_border=true\&area=true)" />
 
-</div>
+\</div>
 
 ---
 
@@ -171,30 +159,29 @@ My goal is to help small businesses manage their daily operations more efficient
 
 I'm always interested in connecting with software engineers, developers, technology enthusiasts, and people building meaningful products.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Nedhi5376">
-<img src="https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github" />
-</a>
+\<a href="[https://github.com/Nedhi5376](https://github.com/Nedhi5376)">
+\<img src="[https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/nedhi-jemal-8306b3371/](https://www.linkedin.com/in/nedhi-jemal-8306b3371/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="[https://professional-portfolio-theta-khaki.vercel.app/](https://professional-portfolio-theta-khaki.vercel.app/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge\&logo=vercel)" />
+\</a>
+\<a href="mailto\:nadhijemal503\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail)" />
+\</a>
 
-<a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://professional-portfolio-theta-khaki.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" />
-</a>
-
-<a href="mailto:nadhijemal503@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
-</a>
-
-<br/><br/>
+\<br/>\<br/>
 
 ### 💡 Learn Continuously. Build Thoughtfully. Create Impact.
 
 *Thanks for visiting my GitHub profile!*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=110&section=footer" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:9333EA,50:6366F1,100:06B6D4\&height=110\&section=footer)" />
 
-</div>
+\</div>
+
+\<!-- Last updated: December 31, 2026 -->&#x20;
