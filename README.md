@@ -1,6 +1,4 @@
- <div align="center">
-[![GitArena Stats](https://gitarena.dev/api/badge/Nedhi5376?timeframe=month&theme=light&color=purple)](https://gitarena.dev/u/Nedhi5376)
-<p>
+
   
 </p>
 
