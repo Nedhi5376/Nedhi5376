@@ -1,25 +1,33 @@
+# 👋 Hi, I'm Nadhii Jemal Abdula
 
-  
-</p>
+<div align="center">
 
-<p>
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;5th-Year+Software+Engineering+Student;Building+Modern+Web+Applications;Currently+Learning+DevOps;Always+Learning+%7C+Always+Building"
-    alt="Animated introduction"
-  />
-</p>
+<!-- Animated Gradient Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=200&section=header&text=Nadhii%20Jemal%20Abdula&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17" />
 
-<p>
-  <a href="https://github.com/Nedhi5376">
-    <img src="https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://professional-portfolio-theta-khaki.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2ECC71?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+### Software Engineering Student | Full-Stack Developer | Technology Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=750&lines=Building+Real-World+Software+Solutions;Full-Stack+Web+%26+Mobile+Development;Exploring+DevOps+%26+Cybersecurity;Turning+Ideas+Into+Working+Products;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/Nedhi5376">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://professional-portfolio-theta-khaki.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:nadhijemal503@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Nedhi5376&label=PROFILE%20VIEWS&color=6366F1&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/Nedhi5376?label=FOLLOWERS&style=for-the-badge&color=22C55E&logo=github" />
 
 </div>
 
@@ -27,107 +35,109 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Nadhii Jemal Abdula**, a 5th-year Software Engineering student at Haramaya University, Ethiopia. I'm passionate about building practical, secure, and maintainable software solutions.
+Hello! I'm **Nadhii Jemal Abdula**, a Software Engineering student at **Haramaya University, Ethiopia**, passionate about designing and developing practical software solutions.
 
-- 💻 Interested in full-stack web development and software engineering.
-- 🌱 Currently learning **DevOps** and improving my software engineering skills.
-- 🔐 Interested in cybersecurity and application security.
-- 🧠 Enjoy solving problems and exploring new technologies.
-- 🚀 Focused on writing clean code and developing reliable applications.
+I enjoy transforming real-world problems into useful digital products through software engineering, modern development technologies, and continuous learning.
+
+- 🎓 Software Engineering — Haramaya University.
+- 💻 Interested in Full-Stack Web and Mobile Development.
+- 🚀 Building practical software products and applications.
+- 🔐 Exploring Cybersecurity and Application Security.
+- ⚙️ Currently expanding my knowledge of DevOps.
+- 🧠 Interested in Software Architecture, Clean Code, and Problem Solving.
+- 🌍 Open to learning, collaboration, and meaningful technology projects.
+
+**My philosophy:** Don't just write code. Build solutions that solve real problems.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages & Frameworks
+### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,cs,dotnet,php" alt="Java, C++, C#, .NET, PHP" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,cpp,cs,php,js,ts,python" />
 </p>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
 </p>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,django" alt="Node.js, Express, Python, Django" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,django" />
+</p>
+
+### Mobile Application Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,expo" />
 </p>
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" alt="MongoDB, PostgreSQL, MySQL" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 </p>
 
-### Tools and DevOps
+### Tools & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Git, GitHub, Docker, Linux, VS Code" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
 </p>
 
-### Additional Technical Interests
+### Engineering Practices
 
-- REST API development and integration
-- Authentication and authorization
-- Cybersecurity and risk assessment
-- Software testing and debugging
-- Deployment and CI/CD fundamentals
+- RESTful API Design and Integration
+- Object-Oriented Programming (OOP)
+- Clean Architecture and Separation of Concerns
+- Database Design and Normalization
+- Authentication and Authorization
+- Software Testing and Debugging
+- Version Control and Team Collaboration
+- CI/CD and Deployment Fundamentals
 
 ---
 
-## 🏗️ My Development Approach
+## 🚀 What I'm Building
+
+### 📱 Digital Shop
+
+An offline-first digital business management and financial recordkeeping platform designed for Ethiopian micro and small enterprises.
+
+**Core focus:**
+- Sales and purchase management.
+- Inventory and stock tracking.
+- Customer and supplier debt management.
+- Business financial records and reports.
+- Multilingual support.
+
+**Technology:** React Native, Expo, Node.js, Express, PostgreSQL.
+
+My goal is to help small businesses manage their daily operations more efficiently through accessible technology.
+
+---
+
+## 🎯 Current Learning Goals
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-USER%20NEEDS-111111?style=for-the-badge" alt="User Needs" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/02-REQUIREMENTS%20ANALYSIS-064E3B?style=for-the-badge" alt="Requirements Analysis" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/03-SYSTEM%20DESIGN-065F46?style=for-the-badge" alt="System Design" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/04-FRONTEND%20%2B%20BACKEND-047857?style=for-the-badge" alt="Frontend and Backend" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/05-DATABASE%20%2B%20APIs-059669?style=for-the-badge" alt="Database and APIs" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/06-TESTING%20%26%20DEBUGGING-10B981?style=for-the-badge" alt="Testing and Debugging" />
-
-⬇️
-
-<img src="https://img.shields.io/badge/07-DEPLOYMENT%20%26%20IMPROVEMENT-22C55E?style=for-the-badge" alt="Deployment and Improvement" />
+<img src="https://img.shields.io/badge/FOCUS-DEVOPS-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ARCHITECTURE-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-16A34A?style=for-the-badge" />
 
 </div>
 
-I value readable code, clear responsibilities, maintainable architecture, appropriate security controls, and continuous learning.
-
----
-
-## 📚 Currently Learning
-
-<p>
-  <img src="https://img.shields.io/badge/DevOps-Learning-2ECC71?style=for-the-badge&logo=docker&logoColor=white" alt="Learning DevOps" />
-</p>
-
-My current learning goals:
-
-- Understanding Docker and containerization.
-- Learning deployment workflows and CI/CD fundamentals.
-- Improving full-stack development with React and Next.js.
-- Improving API design and application security.
-- Strengthening software architecture and problem-solving skills.
+- Docker and containerization.
+- Linux administration.
+- CI/CD pipelines.
+- Cloud deployment.
+- Application security.
+- Scalable backend architecture.
+- Advanced React and mobile development.
 
 ---
 
@@ -135,43 +145,56 @@ My current learning goals:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nedhi5376&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nedhi5376&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nedhi5376&layout=compact&theme=dark&hide_border=true&bg_color=050505&title_color=22C55E&text_color=E5E7EB" alt="Most used programming languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nedhi5376&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Nedhi5376&theme=dark&hide_border=true&background=050505&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Nedhi5376&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
-
-I'm happy to connect with developers, learn from the tech community, and collaborate on meaningful software projects.
-
-<p align="center">
-  <a href="https://github.com/Nedhi5376">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://professional-portfolio-theta-khaki.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2ECC71?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:nadhijemal503@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## 📈 Contribution Activity
 
 <div align="center">
 
-### 💚 Learn Continuously. Build Thoughtfully. Solve Real Problems.
-
-*Thanks for visiting my profile!*
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nedhi5376&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
-<!-- Last updated: November 19, 2026 -->
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with software engineers, developers, technology enthusiasts, and people building meaningful products.
+
+<div align="center">
+
+<a href="https://github.com/Nedhi5376">
+<img src="https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/nedhi-jemal-8306b3371/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://professional-portfolio-theta-khaki.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" />
+</a>
+
+<a href="mailto:nadhijemal503@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<br/><br/>
+
+### 💡 Learn Continuously. Build Thoughtfully. Create Impact.
+
+*Thanks for visiting my GitHub profile!*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:6366F1,100:06B6D4&height=110&section=footer" />
+
+</div>
