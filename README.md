@@ -161,18 +161,7 @@ I'm always interested in connecting with software engineers, developers, technol
 
 \<div align="center">
 
-\<a href="[https://github.com/Nedhi5376](https://github.com/Nedhi5376)">
-\<img src="[https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/nedhi-jemal-8306b3371/](https://www.linkedin.com/in/nedhi-jemal-8306b3371/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
-\<a href="[https://professional-portfolio-theta-khaki.vercel.app/](https://professional-portfolio-theta-khaki.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge\&logo=vercel)" />
-\</a>
-\<a href="mailto\:nadhijemal503\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail)" />
-\</a>
+\<a href="[https://github.com/Nedhi5376](https://github.com/Nedhi5376)"> \<img src="[https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Nedhi5376-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/nedhi-jemal-8306b3371/](https://www.linkedin.com/in/nedhi-jemal-8306b3371/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://professional-portfolio-theta-khaki.vercel.app/](https://professional-portfolio-theta-khaki.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge\&logo=vercel)" /> \</a> \<a href="mailto\:nadhijemal503\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail)" /> \</a>
 
 \<br/>\<br/>
 
